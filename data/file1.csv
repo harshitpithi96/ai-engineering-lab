@@ -1,0 +1,4 @@
+name,description
+LangChain,"A framework for developing LLM-powered applications."
+OpenAI,"An AI research company developing advanced language models."
+Chroma,"An open-source vector store for embeddings and similarity search."
